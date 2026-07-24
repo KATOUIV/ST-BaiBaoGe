@@ -1,11 +1,14 @@
 {
   "packageName": "com.baibaoge.mobile",
-  "versionCode": 2,
-  "versionName": "0.2",
-  "apkUrl": "https://github.com/baibai-git/ST-BaiBaoGe/releases/download/v0.2/BaiBaoGe-0.2.apk",
-  "sha256": "6f6e814586c615c1f39fae88cb746c6c7242950d57b353368b981531fc0be87e",
-  "fileSize": 3618050,
+  "versionCode": 3,
+  "versionName": "0.2.1",
+  "apkUrl": "https://github.com/baibai-git/ST-BaiBaoGe/releases/download/v0.2.1/BaiBaoGe-0.2.1.apk",
+  "sha256": "374c6be992ecff88bef0c086f8a89cf15fd637a07a6d5fdc7dce4581fe4dac51",
+  "fileSize": 3621366,
   "notes": [
-    "防遮挡区域现在会跟随酒馆的主题颜色。"
+    "修复酒馆内角色、聊天、预设等内容无法导出的问题。",
+    "更新检查不再受 GitHub Raw 缓存影响。",
+    "返回手势需要在两秒内确认两次，减少误触。",
+    "修复点击“稍后”时可能出现无关错误提示的问题。"
   ]
 }
