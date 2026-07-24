@@ -1,0 +1,11 @@
+{
+  "packageName": "com.baibaoge.mobile",
+  "versionCode": 1,
+  "versionName": "0.1",
+  "apkUrl": "https://github.com/baibai-git/ST-BaiBaoGe/releases/download/v0.1/BaiBaoGe-0.1.apk",
+  "sha256": "5ea95b6a453e80aaec1ff0516d840c6c7da630d5caab5e6cdf469fe4bded00ee",
+  "fileSize": 3616526,
+  "notes": [
+    "首个公开测试版本。"
+  ]
+}
