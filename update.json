@@ -1,15 +1,15 @@
 {
   "packageName": "com.baibaoge.mobile",
-  "versionCode": 5,
-  "versionName": "0.2.2",
-  "apkUrl": "https://img.baibai.cv/f/kDPjIX/%E6%9F%8F%E5%AE%9D%E9%98%81-0.2.2.apk",
-  "sha256": "c4ef13ab32765d24e36d150e2f8f42083124ce1d3cb123e7fafe594a14297c08",
-  "fileSize": 3622390,
+  "versionCode": 6,
+  "versionName": "0.3",
+  "apkUrl": "https://img.baibai.cv/f/xpA5FM/BaiBaoGe-0.3.apk",
+  "sha256": "134447eff0fcb8f06a1f921a2cb9fb76e4a26051094a1cb1d8b7831494dc1c7d",
+  "fileSize": 3633790,
   "notes": [
-    "修复部分设备上酒馆内角色、聊天、预设等内容仍然无法导出的问题。",
-    "新增文件导出完成通知，点击通知可以打开导出的文件。",
-    "更新检查不再受 GitHub Raw 缓存影响。",
-    "返回手势需要在两秒内确认两次，减少误触。",
-    "修复点击“稍后”时可能出现无关错误提示的问题。"
+    "悬浮球默认开启，首次使用时引导完成悬浮窗和后台运行授权。",
+    "默认大小调整为 48 dp，最小可调至 28 dp。",
+    "悬浮球仅在靠近上下左右边缘时吸附并部分隐藏，其余位置可自由停留。",
+    "悬浮球支持自定义图标、六种形状和大小。",
+    "边缘吸附开关移至样式弹窗首屏，打开设置即可看到。"
   ]
 }
