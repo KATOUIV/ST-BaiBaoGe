@@ -1,10 +1,10 @@
 {
   "packageName": "com.baibaoge.mobile",
-  "versionCode": 6,
-  "versionName": "0.3",
-  "apkUrl": "https://img.baibai.cv/f/xpA5FM/BaiBaoGe-0.3.apk",
-  "sha256": "134447eff0fcb8f06a1f921a2cb9fb76e4a26051094a1cb1d8b7831494dc1c7d",
-  "fileSize": 3633790,
+  "versionCode": 7,
+  "versionName": "0.3.1",
+  "apkUrl": "https://img.baibai.cv/f/oprbSO/BaiBaoGe-0.3.1.apk",
+  "sha256": "5590bf272bc4a195f2edde55178aea83424f3572622ef826ce3bbb54f3bd7d10",
+  "fileSize": 3635218,
   "notes": [
     "悬浮球默认开启，首次使用时引导完成悬浮窗和后台运行授权。",
     "默认大小调整为 48 dp，最小可调至 28 dp。",
