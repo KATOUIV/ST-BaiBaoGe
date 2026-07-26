@@ -1,15 +1,15 @@
 {
   "packageName": "com.baibaoge.mobile",
-  "versionCode": 7,
-  "versionName": "0.3.1",
-  "apkUrl": "https://img.baibai.cv/f/oprbSO/BaiBaoGe-0.3.1.apk",
-  "sha256": "5590bf272bc4a195f2edde55178aea83424f3572622ef826ce3bbb54f3bd7d10",
-  "fileSize": 3635218,
+  "versionCode": 8,
+  "versionName": "0.4",
+  "apkUrl": "https://img.baibai.cv/f/XZL4Ud/BaiBaoGe-0.4.apk",
+  "sha256": "e6094b78ef7fc95083d6c0bd8329180a76713f341864285e94e666d70fdba9e9",
+  "fileSize": 3638458,
   "notes": [
-    "悬浮球默认开启，首次使用时引导完成悬浮窗和后台运行授权。",
-    "默认大小调整为 48 dp，最小可调至 28 dp。",
-    "悬浮球仅在靠近上下左右边缘时吸附并部分隐藏，其余位置可自由停留。",
-    "悬浮球支持自定义图标、六种形状和大小。",
-    "边缘吸附开关移至样式弹窗首屏，打开设置即可看到。"
+    "顶部留空升级为滑动条，可围绕系统推荐值微调，并显示贴顶和最大刻度。",
+    "新增隐藏手机状态栏开关，进入酒馆时可隐藏顶部时间和电量。",
+    "设置页按进入酒馆、悬浮球、更新分组，更容易找到对应设置。",
+    "修复系统长截图在酒馆页面出现文字重影的问题（需要 Android 12L 及以上）。",
+    "打不开酒馆时会显示具体的错误码和原因，方便排查网络问题。"
   ]
 }
