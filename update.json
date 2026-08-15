@@ -1,12 +1,15 @@
 {
   "packageName": "com.baibaoge.mobile",
-  "versionCode": 9,
-  "versionName": "0.4.1",
-  "apkUrl": "https://img.baibai.cv/f/dbeatQ/BaiBaoGe-0.4.1.apk",
-  "sha256": "7c205825fa9c667dd3fef11b404137c9058f3d8845535f6945a340aed1ffc57d",
-  "fileSize": 3638498,
+  "versionCode": 10,
+  "versionName": "0.5",
+  "apkUrl": "https://img.baibai.cv/f/g7zDSG/BaiBaoGe-0.5.apk",
+  "sha256": "4bee5bcc11fc34f1a9f92a055be15da96921bd3b179a4a3cc954d57bdc9b4284",
+  "fileSize": 4643239,
   "notes": [
-    "修复底部留空区域仍为白色的问题：底部导航栏、WebView 背景现在都会跟随 ST 主题色填充，与顶部一致。",
-    "导航栏图标颜色随主题明暗自动切换，深色主题下白色图标、浅色主题下黑色图标。"
+    "新增广告过滤（默认开启），拦截广告和追踪域名，规则每 8 小时自动更新，已添加的酒馆域名始终放行。",
+    "酒馆网页有历史记录时，侧滑返回上一页；到达初始页后返回柏宝阁主页。",
+    "返回主页后保留酒馆网页和当前会话，可随时继续使用。",
+    "新增抱猫与困困两套桌面图标，可在主页直接切换。",
+    "悬浮球默认改为圆形抱猫图标，并新增圆形困困图标。"
   ]
 }
