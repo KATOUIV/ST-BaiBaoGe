@@ -1,15 +1,12 @@
 {
   "packageName": "com.baibaoge.mobile",
-  "versionCode": 10,
-  "versionName": "0.5",
-  "apkUrl": "https://img.baibai.cv/f/g7zDSG/BaiBaoGe-0.5.apk",
-  "sha256": "4bee5bcc11fc34f1a9f92a055be15da96921bd3b179a4a3cc954d57bdc9b4284",
-  "fileSize": 4643239,
+  "versionCode": 11,
+  "versionName": "0.5.1",
+  "apkUrl": "https://img.baibai.cv/f/PPnZig/BaiBaoGe-0.5.1.apk",
+  "sha256": "8e7f06b1941779595294eb34cebdd7289e3a15327d644ee270edf673a9313f16",
+  "fileSize": 4643635,
   "notes": [
-    "新增广告过滤（默认开启），拦截广告和追踪域名，规则每 8 小时自动更新，已添加的酒馆域名始终放行。",
-    "酒馆网页有历史记录时，侧滑返回上一页；到达初始页后返回柏宝阁主页。",
-    "返回主页后保留酒馆网页和当前会话，可随时继续使用。",
-    "新增抱猫与困困两套桌面图标，可在主页直接切换。",
-    "悬浮球默认改为圆形抱猫图标，并新增圆形困困图标。"
+    "修复酒馆内图片下载失败：同源 HTTP/HTTPS 下载改由柏宝阁原生桥接保存到系统下载目录。",
+    "修复聊天导入时无法选择 JSONL 文件的问题。"
   ]
 }
