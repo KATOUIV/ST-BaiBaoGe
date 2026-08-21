@@ -1,10 +1,10 @@
 {
   "packageName": "com.baibaoge.mobile",
-  "versionCode": 11,
-  "versionName": "0.5.1",
-  "apkUrl": "https://img.baibai.cv/f/PPnZig/BaiBaoGe-0.5.1.apk",
-  "sha256": "8e7f06b1941779595294eb34cebdd7289e3a15327d644ee270edf673a9313f16",
-  "fileSize": 4643635,
+  "versionCode": 12,
+  "versionName": "0.5.2",
+  "apkUrl": "https://img.baibai.cv/f/MOoKty/BaiBaoGe-0.5.2.apk",
+  "sha256": "078820b791c88bf6aa8381d0aa303cc07ba47fe0c943e9726b904eb0364c8a66",
+  "fileSize": 4643919,
   "notes": [
     "修复酒馆内图片下载失败：同源 HTTP/HTTPS 下载改由柏宝阁原生桥接保存到系统下载目录。",
     "修复聊天导入时无法选择 JSONL 文件的问题。"
